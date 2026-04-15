@@ -1,0 +1,14 @@
+[
+  {
+    "scenario": "valid_login", 
+    "password": "secret_sauce"
+  },
+  {
+    "scenario": "empty_password", 
+    "password": ""
+  },
+  {
+    "scenario": "wrong_password", 
+    "password": "wrong_password_123"
+  }
+]
